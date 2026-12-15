@@ -1,0 +1,8 @@
+{
+  "name": "git-status",
+  "version": "0.1.0",
+  "description": "Shows the Git branch with its Git Town parents and the changed lines under the prompt",
+  "author": { "name": "Evgenii Serebriakov" },
+  "license": "MIT",
+  "engines": { "claude-code": ">=2.1.323" }
+}
