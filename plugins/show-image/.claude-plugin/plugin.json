@@ -1,0 +1,8 @@
+{
+  "name": "show-image",
+  "version": "0.1.0",
+  "description": "Gives Claude a show_image tool that draws a PNG inline in the conversation",
+  "author": { "name": "Evgenii Serebriakov" },
+  "license": "MIT",
+  "engines": { "claude-code": ">=2.1.323" }
+}

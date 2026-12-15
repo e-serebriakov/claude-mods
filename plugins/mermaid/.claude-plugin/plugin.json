@@ -1,0 +1,8 @@
+{
+  "name": "mermaid",
+  "version": "0.2.0",
+  "description": "Draws mermaid code blocks in replies as text diagrams with mermaid-ascii",
+  "author": { "name": "Evgenii Serebriakov" },
+  "license": "MIT",
+  "engines": { "claude-code": ">=2.1.323" }
+}

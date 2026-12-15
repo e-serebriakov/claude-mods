@@ -1,0 +1,7 @@
+{
+  "name": "rex-status",
+  "version": "0.1.0",
+  "description": "Reports Claude Code's state (working, blocked, done) to the Rex terminal's tabs",
+  "author": { "name": "Evgenii Serebriakov" },
+  "license": "MIT"
+}

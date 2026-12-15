@@ -1,0 +1,24 @@
+{
+  "name": "eserebriakov-mods",
+  "description": "Claude Code plugins for the terminal: mermaid diagrams, inline PNGs and Rex tab status",
+  "owner": {
+    "name": "Evgenii Serebriakov"
+  },
+  "plugins": [
+    {
+      "name": "mermaid",
+      "source": "./plugins/mermaid",
+      "description": "Draws mermaid code blocks in replies as text diagrams with mermaid-ascii"
+    },
+    {
+      "name": "show-image",
+      "source": "./plugins/show-image",
+      "description": "Gives Claude a show_image tool that draws a PNG inline in the conversation"
+    },
+    {
+      "name": "rex-status",
+      "source": "./plugins/rex-status",
+      "description": "Reports Claude Code's state (working, blocked, done) to the Rex terminal's tabs"
+    }
+  ]
+}
