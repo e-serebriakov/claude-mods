@@ -19,6 +19,11 @@
       "name": "rex-status",
       "source": "./plugins/rex-status",
       "description": "Reports Claude Code's state (working, blocked, done) to the Rex terminal's tabs"
+    },
+    {
+      "name": "git-status",
+      "source": "./plugins/git-status",
+      "description": "Shows the Git branch with its Git Town parents and the changed lines under the prompt"
     }
   ]
 }
